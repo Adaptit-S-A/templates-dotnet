@@ -18,9 +18,11 @@ git pull template main
 ```
 
 4. Rename the solution and project files, replacing 'Sample' to match your project name.
-   1. Sample.sln
+   1. Sample.slnx
    2. Sample.sln.DotSettings
    3. Sample.code-workspace
+
+5. `global.json` pins the .NET 10 SDK and runs `dotnet test` on Microsoft.Testing.Platform; test projects reference `xunit.v3.mtp-v2`.
 
 > Keep in mind that until the dotnet toolset handles generating new projects correctly, you will need to edit new csproj files and remove Version attributes from PackageReference entries. For more details consult [Central Package Management].
 
